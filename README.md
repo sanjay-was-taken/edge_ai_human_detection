@@ -28,6 +28,9 @@ The accelerator was implemented entirely in handwritten Verilog RTL without rely
 
 ## Architecture
 
+![Inference Pipeline](images/flowchart.png)
+
+
 ```text
 Input Image (32×32 Grayscale)
             ↓
