@@ -67,7 +67,7 @@ Output: Binary Classification
 
 **Validation Accuracy: 93.6%**
 
-Dataset: [Human Detection Dataset — Kaggle](https://www.kaggle.com)
+Dataset: [Human Detection Dataset — Kaggle](https://www.kaggle.com/datasets/constantinwerner/human-detection-dataset)
 
 ---
 
